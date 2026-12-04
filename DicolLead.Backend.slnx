@@ -1,0 +1,1 @@
+<Solution><Project Path="src/DicolLead.Domain/DicolLead.Domain.csproj"/><Project Path="src/DicolLead.Application/DicolLead.Application.csproj"/><Project Path="src/DicolLead.Infrastructure/DicolLead.Infrastructure.csproj"/><Project Path="src/DicolLead.Api/DicolLead.Api.csproj"/></Solution>

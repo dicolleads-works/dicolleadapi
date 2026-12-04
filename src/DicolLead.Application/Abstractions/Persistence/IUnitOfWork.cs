@@ -1,0 +1,1 @@
+namespace DicolLead.Application.Abstractions.Persistence; public interface IUnitOfWork{IRepository<TEntity> Repository<TEntity>() where TEntity:class;Task<int> SaveChangesAsync(CancellationToken ct=default);Task ExecuteInTransactionAsync(Func<CancellationToken,Task> action,CancellationToken ct=default);}
